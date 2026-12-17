@@ -1,0 +1,49 @@
+{
+  "jobs": [
+    {
+      "id": "9ab50f05-7263-45bb-880b-3305718a9a92",
+      "title": "Senior UX Designer",
+      "department": "Ecosystem",
+      "team": "Ecosystem",
+      "employmentType": "FullTime",
+      "location": "Europe - Anywhere",
+      "shouldDisplayCompensationOnJobPostings": false,
+      "secondaryLocations": [
+        {
+          "location": "Portugal",
+          "address": {
+            "postalAddress": {
+              "addressCountry": "Portugal"
+            }
+          }
+        },
+        {
+          "location": "Netherlands",
+          "address": {
+            "postalAddress": {
+              "addressCountry": "Netherlands"
+            }
+          }
+        }
+      ],
+      "publishedAt": "2026-12-01T15:39:33.490+00:00",
+      "isListed": true,
+      "isRemote": true,
+      "workplaceType": "Remote",
+      "address": {
+        "postalAddress": {}
+      },
+      "jobUrl": "https://jobs.ashbyhq.com/openhomefoundation/9ab50f05-7263-45bb-880b-3305718a9a92",
+      "applyUrl": "https://jobs.ashbyhq.com/openhomefoundation/9ab50f05-7263-45bb-880b-3305718a9a92/application",
+      "descriptionHtml": "<p>Shortened description.</p>",
+      "descriptionPlain": "Shortened description.",
+      "compensation": {
+        "compensationTierSummary": null,
+        "scrapeableCompensationSalarySummary": null,
+        "compensationTiers": [],
+        "summaryComponents": []
+      }
+    }
+  ],
+  "apiVersion": "1"
+}

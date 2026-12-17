@@ -1,0 +1,37 @@
+# serializer version: 1
+# name: test_diagnostics
+  dict({
+    'nabucasa': dict({
+      'jobs': list([
+        dict({
+          'apply_url': 'https://jobs.ashbyhq.com/nabucasa/c738f254-7bbf-47ac-9d2e-7423e3506888/application',
+          'compensation': None,
+          'department': 'Operations',
+          'employment_type': 'Full time',
+          'id': 'c738f254-7bbf-47ac-9d2e-7423e3506888',
+          'location': 'Europe - Anywhere',
+          'locations': list([
+            'Europe - Anywhere',
+            'Greece',
+            'Portugal',
+            'Latvia',
+          ]),
+          'organization': 'Nabu Casa',
+          'published_at': '2026-11-06T14:03:12.649000+00:00',
+          'team': 'Support',
+          'title': 'Senior ICT Technician',
+          'url': 'https://jobs.ashbyhq.com/nabucasa/c738f254-7bbf-47ac-9d2e-7423e3506888',
+          'workplace_type': 'Remote',
+        }),
+      ]),
+      'last_error': None,
+      'last_update_success': True,
+    }),
+    'openhomefoundation': dict({
+      'jobs': list([
+      ]),
+      'last_error': 'JobBoardResponseError("Unexpected format: KeyError(\'jobs\')")',
+      'last_update_success': False,
+    }),
+  })
+# ---

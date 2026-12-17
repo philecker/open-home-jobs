@@ -1,0 +1,20 @@
+new_job_posted:
+  fields:
+    organizations:
+      selector:
+        select:
+          multiple: true
+          translation_key: organizations
+          options:
+            - nabucasa
+            - openhomefoundation
+    keywords:
+      example: '["developer", "engineer"]'
+      selector:
+        text:
+          multiple: true
+    locations:
+      example: '["United States", "North America"]'
+      selector:
+        text:
+          multiple: true

@@ -1,0 +1,102 @@
+{
+  "config": {
+    "abort": {
+      "reconfigure_successful": "The monitored organizations were updated."
+    },
+    "error": {
+      "cannot_connect": "A job board could not be read. Check your internet connection and try again.",
+      "no_organization": "Select at least one organization."
+    },
+    "step": {
+      "reconfigure": {
+        "data": {
+          "organizations": "Organizations"
+        },
+        "data_description": {
+          "organizations": "The job boards to check every hour."
+        }
+      },
+      "user": {
+        "data": {
+          "organizations": "Organizations"
+        },
+        "data_description": {
+          "organizations": "The job boards to check every hour."
+        },
+        "description": "Get notified about new job postings. Home Assistant itself is developed by the Open Home Foundation. Nabu Casa runs Home Assistant Cloud and makes the official hardware."
+      }
+    }
+  },
+  "entity": {
+    "button": {
+      "announce_latest": {
+        "name": "Test with latest job"
+      }
+    },
+    "event": {
+      "new_job": {
+        "name": "New job",
+        "state_attributes": {
+          "event_type": {
+            "state": {
+              "posted": "Posted"
+            }
+          }
+        }
+      }
+    },
+    "sensor": {
+      "open_positions": {
+        "name": "Open positions",
+        "state_attributes": {
+          "jobs": {
+            "name": "Jobs"
+          }
+        },
+        "unit_of_measurement": "jobs"
+      }
+    }
+  },
+  "exceptions": {
+    "job_board_invalid_response": {
+      "message": "The job board of {organization} sent a response that can't be used."
+    },
+    "job_board_unreachable": {
+      "message": "The job board of {organization} could not be reached."
+    },
+    "no_job_board_available": {
+      "message": "None of the job boards could be read."
+    },
+    "no_open_positions": {
+      "message": "{organization} has no open positions to test with."
+    }
+  },
+  "selector": {
+    "organizations": {
+      "options": {
+        "nabucasa": "Nabu Casa",
+        "openhomefoundation": "Open Home Foundation (Home Assistant)"
+      }
+    }
+  },
+  "triggers": {
+    "new_job_posted": {
+      "description": "Triggers once for each new job posting at Nabu Casa or the Open Home Foundation.",
+      "fields": {
+        "keywords": {
+          "description": "Only trigger if a word in the title, department, or team starts with one of these. Leave empty for all jobs.",
+          "name": "Keywords"
+        },
+        "locations": {
+          "description": "Only trigger if a word in one of the job's locations starts with one of these, for example North America. Leave empty for all locations.",
+          "name": "Locations"
+        },
+        "organizations": {
+          "description": "Only trigger for these organizations. Leave empty for all.",
+          "name": "Organizations"
+        }
+      },
+      "name": "New job posted"
+    }
+  }
+}

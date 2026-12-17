@@ -1,0 +1,152 @@
+# serializer version: 1
+# name: test_entities[sensor.nabu_casa_jobs_open_positions-entry]
+  EntityRegistryEntrySnapshot({
+    'aliases': list([
+      None,
+    ]),
+    'area_id': None,
+    'capabilities': dict({
+      <SensorEntityCapabilityAttribute.STATE_CLASS: 'state_class'>: <SensorStateClass.MEASUREMENT: 'measurement'>,
+    }),
+    'config_entry_id': <ANY>,
+    'config_subentry_id': None,
+    'device_class': None,
+    'device_id': <DeviceEntry identifiers=[('open_home_jobs', 'nabucasa')]>,
+    'disabled_by': None,
+    'domain': 'sensor',
+    'entity_category': None,
+    'entity_id': 'sensor.nabu_casa_jobs_open_positions',
+    'has_entity_name': True,
+    'hidden_by': None,
+    'icon': None,
+    'id': <ANY>,
+    'labels': set({
+    }),
+    'name': None,
+    'object_id_base': 'Open positions',
+    'options': dict({
+    }),
+    'original_device_class': None,
+    'original_icon': None,
+    'original_name': 'Open positions',
+    'platform': 'open_home_jobs',
+    'previous_unique_id': None,
+    'suggested_object_id': None,
+    'supported_features': 0,
+    'translation_key': 'open_positions',
+    'unique_id': 'nabucasa_open_positions',
+    'unit_of_measurement': 'jobs',
+  })
+# ---
+# name: test_entities[sensor.nabu_casa_jobs_open_positions-state]
+  StateSnapshot({
+    'attributes': ReadOnlyDict({
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Nabu Casa jobs Open positions',
+      'jobs': list([
+        dict({
+          'apply_url': 'https://jobs.ashbyhq.com/nabucasa/c738f254-7bbf-47ac-9d2e-7423e3506888/application',
+          'compensation': None,
+          'department': 'Operations',
+          'employment_type': 'Full time',
+          'id': 'c738f254-7bbf-47ac-9d2e-7423e3506888',
+          'location': 'Europe - Anywhere',
+          'locations': list([
+            'Europe - Anywhere',
+            'Greece',
+            'Portugal',
+            'Latvia',
+          ]),
+          'organization': 'Nabu Casa',
+          'published_at': '2026-11-06T14:03:12.649000+00:00',
+          'team': 'Support',
+          'title': 'Senior ICT Technician',
+          'url': 'https://jobs.ashbyhq.com/nabucasa/c738f254-7bbf-47ac-9d2e-7423e3506888',
+          'workplace_type': 'Remote',
+        }),
+      ]),
+      <SensorEntityCapabilityAttribute.STATE_CLASS: 'state_class'>: <SensorStateClass.MEASUREMENT: 'measurement'>,
+      <EntityStateAttribute.UNIT_OF_MEASUREMENT: 'unit_of_measurement'>: 'jobs',
+    }),
+    'context': <ANY>,
+    'entity_id': 'sensor.nabu_casa_jobs_open_positions',
+    'last_changed': <ANY>,
+    'last_reported': <ANY>,
+    'last_updated': <ANY>,
+    'state': '1',
+  })
+# ---
+# name: test_entities[sensor.open_home_foundation_jobs_open_positions-entry]
+  EntityRegistryEntrySnapshot({
+    'aliases': list([
+      None,
+    ]),
+    'area_id': None,
+    'capabilities': dict({
+      <SensorEntityCapabilityAttribute.STATE_CLASS: 'state_class'>: <SensorStateClass.MEASUREMENT: 'measurement'>,
+    }),
+    'config_entry_id': <ANY>,
+    'config_subentry_id': None,
+    'device_class': None,
+    'device_id': <DeviceEntry identifiers=[('open_home_jobs', 'openhomefoundation')]>,
+    'disabled_by': None,
+    'domain': 'sensor',
+    'entity_category': None,
+    'entity_id': 'sensor.open_home_foundation_jobs_open_positions',
+    'has_entity_name': True,
+    'hidden_by': None,
+    'icon': None,
+    'id': <ANY>,
+    'labels': set({
+    }),
+    'name': None,
+    'object_id_base': 'Open positions',
+    'options': dict({
+    }),
+    'original_device_class': None,
+    'original_icon': None,
+    'original_name': 'Open positions',
+    'platform': 'open_home_jobs',
+    'previous_unique_id': None,
+    'suggested_object_id': None,
+    'supported_features': 0,
+    'translation_key': 'open_positions',
+    'unique_id': 'openhomefoundation_open_positions',
+    'unit_of_measurement': 'jobs',
+  })
+# ---
+# name: test_entities[sensor.open_home_foundation_jobs_open_positions-state]
+  StateSnapshot({
+    'attributes': ReadOnlyDict({
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Open Home Foundation jobs Open positions',
+      'jobs': list([
+        dict({
+          'apply_url': 'https://jobs.ashbyhq.com/openhomefoundation/9ab50f05-7263-45bb-880b-3305718a9a92/application',
+          'compensation': None,
+          'department': 'Ecosystem',
+          'employment_type': 'Full time',
+          'id': '9ab50f05-7263-45bb-880b-3305718a9a92',
+          'location': 'Europe - Anywhere',
+          'locations': list([
+            'Europe - Anywhere',
+            'Portugal',
+            'Netherlands',
+          ]),
+          'organization': 'Open Home Foundation',
+          'published_at': '2026-12-01T15:39:33.490000+00:00',
+          'team': 'Ecosystem',
+          'title': 'Senior UX Designer',
+          'url': 'https://jobs.ashbyhq.com/openhomefoundation/9ab50f05-7263-45bb-880b-3305718a9a92',
+          'workplace_type': 'Remote',
+        }),
+      ]),
+      <SensorEntityCapabilityAttribute.STATE_CLASS: 'state_class'>: <SensorStateClass.MEASUREMENT: 'measurement'>,
+      <EntityStateAttribute.UNIT_OF_MEASUREMENT: 'unit_of_measurement'>: 'jobs',
+    }),
+    'context': <ANY>,
+    'entity_id': 'sensor.open_home_foundation_jobs_open_positions',
+    'last_changed': <ANY>,
+    'last_reported': <ANY>,
+    'last_updated': <ANY>,
+    'state': '1',
+  })
+# ---

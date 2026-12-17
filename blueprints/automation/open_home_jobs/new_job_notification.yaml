@@ -1,0 +1,70 @@
+blueprint:
+  name: New Home Assistant job notification
+  description: >-
+    Sends a notification to your phone when Nabu Casa or the Open Home Foundation
+    posts a new job. Tap the notification to open the posting.
+    Requires the Open Home Jobs integration.
+  domain: automation
+  homeassistant:
+    min_version: 2026.12.0
+  input:
+    notify_device:
+      name: Phone or tablet
+      description: A device with the Home Assistant companion app.
+      selector:
+        device:
+          filter:
+            - integration: mobile_app
+    organizations:
+      name: Organizations
+      description: Leave empty for all.
+      default: []
+      selector:
+        select:
+          multiple: true
+          options:
+            - label: Nabu Casa
+              value: nabucasa
+            - label: Open Home Foundation (Home Assistant)
+              value: openhomefoundation
+    keywords:
+      name: Keywords
+      description: >-
+        Only notify if the title, department, or team contains one of these.
+        Leave empty for all jobs.
+      default: []
+      selector:
+        text:
+          multiple: true
+    locations:
+      name: Locations
+      description: >-
+        Only notify if one of the job's locations contains one of these.
+        Leave empty for all locations.
+      default: []
+      selector:
+        text:
+          multiple: true
+
+# Jobs are often posted together. Queued makes sure that none is skipped.
+mode: queued
+max: 25
+
+triggers:
+  - trigger: open_home_jobs.new_job_posted
+    options:
+      organizations: !input organizations
+      keywords: !input keywords
+      locations: !input locations
+
+actions:
+  - domain: mobile_app
+    type: notify
+    device_id: !input notify_device
+    title: "New job at {{ trigger.job.organization }}"
+    message: >-
+      {{ [trigger.job.title, trigger.job.location, trigger.job.employment_type]
+         | select | join(" · ") }}
+    data:
+      url: "{{ trigger.job.url }}"
+      clickAction: "{{ trigger.job.url }}"

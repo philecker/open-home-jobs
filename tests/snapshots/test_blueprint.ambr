@@ -1,0 +1,21 @@
+# serializer version: 1
+# name: test_new_job_notification
+  list([
+    dict({
+      'data': dict({
+        'clickAction': 'https://jobs.ashbyhq.com/nabucasa/developer',
+        'url': 'https://jobs.ashbyhq.com/nabucasa/developer',
+      }),
+      'message': 'Developer · Europe - Anywhere · Full time',
+      'title': 'New job at Nabu Casa',
+    }),
+    dict({
+      'data': dict({
+        'clickAction': 'https://jobs.ashbyhq.com/nabucasa/nomad',
+        'url': 'https://jobs.ashbyhq.com/nabucasa/nomad',
+      }),
+      'message': 'Nomad · Full time',
+      'title': 'New job at Nabu Casa',
+    }),
+  ])
+# ---

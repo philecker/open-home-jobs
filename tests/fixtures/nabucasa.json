@@ -1,0 +1,55 @@
+{
+  "jobs": [
+    {
+      "id": "c738f254-7bbf-47ac-9d2e-7423e3506888",
+      "title": "Senior ICT Technician",
+      "department": "Operations",
+      "team": "Support",
+      "employmentType": "FullTime",
+      "location": "Europe - Anywhere",
+      "shouldDisplayCompensationOnJobPostings": false,
+      "secondaryLocations": [
+        {
+          "location": "Greece",
+          "address": {
+            "postalAddress": {
+              "addressCountry": "Greece"
+            }
+          }
+        },
+        {
+          "location": "Portugal",
+          "address": {
+            "postalAddress": {
+              "addressCountry": "Portugal"
+            }
+          }
+        },
+        {
+          "location": "Latvia",
+          "address": null
+        }
+      ],
+      "publishedAt": "2026-11-06T14:03:12.649+00:00",
+      "isListed": true,
+      "isRemote": true,
+      "workplaceType": "Remote",
+      "address": {
+        "postalAddress": {
+          "addressCountry": "Spain"
+        }
+      },
+      "jobUrl": "https://jobs.ashbyhq.com/nabucasa/c738f254-7bbf-47ac-9d2e-7423e3506888",
+      "applyUrl": "https://jobs.ashbyhq.com/nabucasa/c738f254-7bbf-47ac-9d2e-7423e3506888/application",
+      "descriptionHtml": "<p>Shortened description.</p>",
+      "descriptionPlain": "Shortened description.",
+      "compensation": {
+        "compensationTierSummary": null,
+        "scrapeableCompensationSalarySummary": null,
+        "compensationTiers": [],
+        "summaryComponents": []
+      }
+    }
+  ],
+  "apiVersion": "1"
+}

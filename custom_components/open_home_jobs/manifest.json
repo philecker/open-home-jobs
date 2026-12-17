@@ -1,0 +1,15 @@
+{
+  "domain": "open_home_jobs",
+  "name": "Open Home Jobs",
+  "categories": ["news_social_media"],
+  "codeowners": ["@philecker"],
+  "config_flow": true,
+  "connectivity": ["cloud"],
+  "documentation": "https://github.com/philecker/open-home-jobs",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/philecker/open-home-jobs/issues",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "1.0.0"
+}

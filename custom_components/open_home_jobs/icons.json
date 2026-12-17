@@ -1,0 +1,10 @@
+{
+  "entity": {
+    "button": { "announce_latest": { "default": "mdi:bullhorn-outline" } },
+    "event": { "new_job": { "default": "mdi:briefcase-plus-outline" } },
+    "sensor": { "open_positions": { "default": "mdi:briefcase-search-outline" } }
+  },
+  "triggers": {
+    "new_job_posted": { "trigger": "mdi:briefcase-plus-outline" }
+  }
+}
